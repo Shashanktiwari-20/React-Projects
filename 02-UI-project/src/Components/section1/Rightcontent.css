@@ -1,0 +1,50 @@
+.right-content {
+    width: 66%;
+    height: 75vh;
+
+    display: flex;
+    align-items: stretch;
+
+    gap: 20px;
+
+    overflow-x: auto;
+    overflow-y: hidden;
+
+    padding: 4px 5px 12px;
+
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+}
+
+.right-content::-webkit-scrollbar {
+    display: none;
+}
+
+
+/* Tablet */
+
+@media (max-width: 1000px) {
+    .right-content {
+        width: 64%;
+        height: 70vh;
+        gap: 16px;
+    }
+}
+
+
+/* Mobile */
+
+@media (max-width: 768px) {
+    .right-content {
+        width: 100%;
+        height: 60vh;
+        min-height: 420px;
+
+        gap: 14px;
+
+        padding: 5px 2px 15px;
+
+        scroll-snap-type: x mandatory;
+        overscroll-behavior-x: contain;
+    }
+}
